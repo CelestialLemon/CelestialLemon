@@ -1,6 +1,5 @@
 ### Hi there 👋😀
 
-My name is Ashutosh Shinde, a passionate and self-movtivated software developer from Pune.
 I like developing many things like
 
 - 🌍 Websites
@@ -25,12 +24,7 @@ I have experience with many technologies like
   - <code><img height="20" src="https://pbs.twimg.com/profile_images/591521949462888448/7fmAKGRG_400x400.png"></code> C++
   - <code><img height="20" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ziglang.png"></code> Zig
   - <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"></code> MongoDB/Mongoose
-  
-I like to learn, explore and build new things. Reach out to me using links below and hopefully we can build something great together.
 
-Gmail : ```ashutoshinde22@gmail.com```
-
-LinkedIn : <https://www.linkedin.com/in/ashutosh-shinde-963302198>
   
  
 <!--
